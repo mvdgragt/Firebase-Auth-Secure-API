@@ -26,3 +26,6 @@ firebaseServiceAccountKey.json
 *.njsproj
 *.sln
 *.sw?
+config/firebaseServiceAccountKey.json
+node_modules
+
